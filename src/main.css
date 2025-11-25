@@ -1,0 +1,11 @@
+.table-bordered td,
+.table-bordered th {
+  border-right: 1px solid #dee2e6 !important;
+}
+
+.card.shadow {
+  transition: all 0.2s ease;
+}
+.card.shadow:hover {
+  transform: translateY(-3px);
+}

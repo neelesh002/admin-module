@@ -1,0 +1,37 @@
+/* AddStaff.css */
+
+.addstaff-form-section {
+  padding: 25px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.addstaff-form-section .card {
+  border-radius: 15px;
+  border: none;
+}
+
+/* Heading style (Add Service) */
+.addstaff-form-section .card h4 {
+  background-color: #477D52; /* Custom green background */
+  color: #fff; /* White text */
+  font-weight: bold;
+  padding: 10px 0; /* Add some spacing */
+  border-radius: 10px 10px 0 0; /* Match card top curve */
+  text-align: center;
+}
+
+.addstaff-form-section label {
+  font-weight: 500;
+  color: #333;
+}
+
+.addstaff-form-section .btn-success {
+  background-color: #477D52;
+  border: none;
+  transition: 0.3s;
+}
+
+.addstaff-form-section .btn-success:hover {
+  background-color: #3e6b49;
+}

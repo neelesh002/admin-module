@@ -1,0 +1,37 @@
+/* HAMBURGER - hidden by default */
+.navbar-hamburger {
+  display: none;
+  position: absolute;
+  left: 1px;
+  top: 50%;                      /* centered vertically */
+  transform: translateY(-50%);   /* perfect vertical alignment */
+  background: #0d5d58;           /* your color */
+  color: white;
+  border: none;
+  padding: 7px 11px;
+  border-radius: 8px;
+  z-index: 3000;  
+      width: 45px;               /* above everything */
+}
+
+/* Mobile & Tablet View Only */
+@media (max-width: 1024px) {
+  
+  /* Show the hamburger */
+  .navbar-hamburger {
+    display: block;
+  }
+
+  /* Reduce navbar padding so button is truly left aligned */
+  .navbar {
+    padding-left: 50px !important;   /* enough room for button */
+    padding-right: 15px !important;
+  }
+}
+
+/* Desktop View (Hide Hamburger) */
+@media (min-width: 1025px) {
+  .navbar-hamburger {
+    display: none;
+  }
+}

@@ -1,0 +1,268 @@
+.page-container {
+  padding: 20px;
+}
+ 
+.page-title {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+ 
+/* FILTER ROW CONTAINER */
+.filters-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  flex-wrap: wrap;      /* important for mobile */
+  box-sizing: border-box;
+}
+
+/* INPUT + SELECT */
+.filter-input,
+.filter-select {
+  flex: 1;              /* equal width */
+  min-width: 180px;     /* prevent overflow on mobile */
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* SEARCH BUTTON */
+.filter-btn {
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;  /* prevents breaking */
+}
+ 
+.table-card {
+  padding: 20px;
+  border-radius: 10px;
+}
+ 
+.status {
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: white;
+}
+ 
+.status.confirmed {
+  background: #0d6efd;
+}
+ 
+.status.pending {
+  background: #ffc107;
+  color: black;
+}
+ 
+.status.completed {
+  background: #198754;
+}
+ 
+.status.cancelled {
+  background: #dc3545;
+}
+/* Horizontal scroll fix */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;   /* enables horizontal scroll */
+}
+ 
+.table-wrapper table {
+  min-width: 900px;   /* ensures table stays scrollable on small screens */
+}
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+ 
+.show-entries {
+  margin: 10px 0;
+  font-size: 14px;
+}
+ 
+.show-entries select {
+  padding: 4px 6px;
+  margin: 0 5px;
+}
+ 
+/* Pagination container like screenshot */
+.pagination-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding: 12px 5px;
+}
+ 
+.page-info {
+  font-size: 14px;
+  color: #444;
+}
+ 
+/* Buttons container */
+.pagination-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+ 
+/* Arrow buttons */
+.page-arrow {
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  border: 1px solid #cfd5db;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+ 
+.page-arrow:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+ 
+/* Page number */
+.page-number {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #cfd5db;
+  background: white;
+  cursor: pointer;
+}
+ 
+.page-number.active {
+  background: #0e8d63;   /* your theme green */
+  color: white;
+  border-color: #0e8d63;
+}
+ 
+ /* ---------------- MOBILE RESPONSIVENESS ---------------- */
+@media (max-width: 768px) {
+
+  /* Page container */
+  .page-container {
+    padding: 10px;
+  }
+
+  .filters-row {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .filter-select {
+    /* on small screens prefer native full-width pickers */
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  /* Add a small right padding so the select icon doesn't overlap text on very small phones */
+  .filter-select {
+    padding-right: 36px;
+  }
+
+  /* Show entries dropdown */
+  .show-entries {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  .show-entries select {
+    padding: 6px;
+  }
+
+  /* Table scroll */
+  .table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  table th,
+  table td {
+    padding: 8px 12px;
+  }
+
+  /* Pagination layout */
+  .pagination-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pagination-buttons {
+    gap: 6px;
+  }
+
+  .page-number,
+  .page-arrow {
+    width: 32px;
+    height: 32px;
+    padding: 6px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  
+  /* Reduce heading size */
+  .page-title {
+    font-size: 18px;
+  }
+
+  /* Table minimum width so scroll works smoothly */
+  .table-wrapper table {
+    min-width: 700px;
+  }
+
+  /* Make buttons compact */
+  .btn-sm {
+    padding: 4px 6px !important;
+    font-size: 11px;
+  }
+
+  /* Status pill smaller */
+  .status {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+
+  /* Pagination numbers smaller */
+  .page-number,
+  .page-arrow {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+}
+
+/* Very narrow devices */
+@media (max-width: 420px) {
+  .filter-select {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
+
+/* RESPONSIVE (Mobile View) */
+@media (max-width: 600px) {
+  .filters-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-btn {
+    width: 100%;
+  }
+}

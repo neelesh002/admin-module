@@ -1,0 +1,50 @@
+/* ============================
+   ADMIN PANEL LAYOUT FIXES
+============================ */
+
+/* Make Sidebar + Main Content align horizontally */
+.app-container {
+  display: flex;
+  width: 100%;
+}
+
+/* Main content should sit to the right of the sidebar (desktop) */
+.main-content {
+  margin-left: 250px; /* Sidebar width */
+  width: calc(100% - 250px);
+  transition: margin-left 0.3s ease;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+/* Page content spacing */
+.page-content {
+  padding: 20px;
+}
+
+/* ============================
+   MOBILE RESPONSIVE FIXES
+============================ */
+
+@media (max-width: 1024px) {
+  /* On mobile: sidebar slides over content */
+  .main-content {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+}
+/* OVERRIDE Dashboard.css hiding sidebar on mobile */
+@media (max-width: 1000px) {
+  .sidebar {
+    display: block !important;
+    transform: translateX(-100%);
+    position: fixed !important;
+    z-index: 9999 !important;
+  }
+
+  .sidebar.open {
+    transform: translateX(0) !important;
+    margin-top: 80px;
+  }
+}
+
